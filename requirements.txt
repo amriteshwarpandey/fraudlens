@@ -1,0 +1,8 @@
+numpy
+openpyxl
+pandas
+
+# Only needed to rebuild the workbook (Windows with Excel)
+pywin32; sys_platform == "win32"
+pillow
+pypdfium2
